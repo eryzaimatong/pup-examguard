@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.svg">
+  <img src="assets/readme/banner-light.svg" alt="PUP ExamGuard. Electron · JavaScript · Google Forms. a locked room for online exams" width="100%">
+</picture>
+
 # PUP ExamGuard
 
 Secure exam mode for Google Forms, built for the Polytechnic University of the Philippines.
