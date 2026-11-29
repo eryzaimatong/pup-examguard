@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="PUP ExamGuard. Electron · JavaScript · Google Forms. a locked room for online exams">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3F1FA"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5B4A9E"/><stop offset="1" stop-color="#D6457A"/></linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D6457A" stop-opacity=".28"/><stop offset="1" stop-color="#5B4A9E" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.name{font-size:54px;font-weight:700;fill:#241A57;letter-spacing:-1px}
+.role{font-size:19px;fill:#4A4A68;letter-spacing:.5px}
+.tag{font-size:26px;font-style:italic;fill:url(#ln)}
+.line{fill:none;stroke:url(#ln);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3s ease-out .3s forwards}
+.l2{animation-delay:.8s;opacity:.55}.l3{animation-delay:1.3s;opacity:.45}
+.d{fill:#5B4A9E;opacity:0;animation:pop .6s ease-out forwards}
+.d2{opacity:0;animation:pop2 .6s ease-out .2s forwards}
+.bar{opacity:0;transform-box:fill-box;transform-origin:bottom;transform:scaleY(.2);animation:rise .8s ease-out forwards}
+.bolt{opacity:0;animation:pop2 .8s ease-out 1.2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{to{opacity:.55}}
+@keyframes pop2{to{opacity:1}}
+@keyframes rise{to{opacity:1;transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.line{animation:none;stroke-dashoffset:0}.d{animation:none;opacity:.55}.d2,.bolt{animation:none;opacity:1}.bar{animation:none;opacity:1;transform:none}}
+</style>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<g><path class="line" d="M 930 56 L 1040 98 L 1040 168 C 1040 226 990 258 930 276 C 870 258 820 226 820 168 L 820 98 Z"/><polyline class="line l2" points="882.0,168.0 918.0,206.0 984.0,126.0" style="stroke-width:9"/><circle cx="819.9" cy="173.0" r="3" class="d" style="animation-delay:0.00s"/><circle cx="1104.7" cy="158.7" r="3.5" class="d" style="animation-delay:0.04s"/><circle cx="747.5" cy="64.7" r="3" class="d" style="animation-delay:0.08s"/><circle cx="828.9" cy="109.8" r="3.5" class="d" style="animation-delay:0.12s"/><circle cx="917.5" cy="232.6" r="3" class="d" style="animation-delay:0.16s"/><circle cx="886.8" cy="237.6" r="2.5" class="d" style="animation-delay:0.20s"/><circle cx="986.6" cy="239.1" r="3.5" class="d" style="animation-delay:0.24s"/><circle cx="883.8" cy="65.1" r="2.5" class="d" style="animation-delay:0.28s"/><circle cx="786.9" cy="257.3" r="2.5" class="d" style="animation-delay:0.32s"/><circle cx="846.5" cy="68.3" r="3" class="d" style="animation-delay:0.36s"/></g>
+<text x="64" y="128" class="name">PUP ExamGuard</text>
+<text x="66" y="172" class="role">Electron · JavaScript · Google Forms</text>
+<rect x="66" y="196" width="72" height="4" rx="2" fill="url(#ln)"/>
+<text x="66" y="248" class="tag">a locked room for online exams</text>
+</svg>
